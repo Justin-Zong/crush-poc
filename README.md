@@ -1,1 +1,1 @@
-Crush supports KIMI for coding
+A POC for crush!
